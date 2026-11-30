@@ -28726,5 +28726,32 @@
   "netIncomeMostRecent": -2756927,
   "raisedAmount": null,
   "progressUpdate": null
+ },
+ {
+  "adsh": "0001446275-26-000014",
+  "cik": "1446275",
+  "platform": "startengine",
+  "form": "C-U",
+  "fileDate": "2026-11-30",
+  "edgarUrl": "https://www.sec.gov/Archives/edgar/data/1446275/000144627526000014/0001446275-26-000014-index.htm",
+  "submissionType": "C-U",
+  "issuerName": "LiquidPiston, Inc.",
+  "issuerWebsite": "https://liquidpiston.com/",
+  "issuerCity": "BLOOMFIELD",
+  "issuerState": "CT",
+  "jurisdiction": "DE",
+  "portalName": "StartEngine Primary, LLC",
+  "securityType": "Common Stock",
+  "securityTypeOther": null,
+  "price": 13.5,
+  "offeringAmount": 999985.5,
+  "maximumOfferingAmount": 4999981.5,
+  "deadlineDate": "2026-10-15",
+  "oversubscriptionAccepted": "Y",
+  "currentEmployees": 50,
+  "revenueMostRecent": 10688298,
+  "netIncomeMostRecent": -1292081,
+  "raisedAmount": 3818034.83,
+  "progressUpdate": "After fund settlement and final disbursement, the issuer closed on $3,818,034.83 and 295,230 securities."
  }
 ]
