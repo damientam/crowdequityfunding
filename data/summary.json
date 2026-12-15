@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T22:52:21.938Z",
+ "updatedAt": "2026-12-15T03:40:21.180Z",
  "platforms": {
   "all": {
    "days": [
@@ -3236,20 +3236,34 @@
      "targetAmountSum": 49180,
      "maxAmountSum": 6154454.78,
      "raisedAmountSum": 0
+    },
+    {
+     "date": "2026-12-14",
+     "filings": 6,
+     "newProjects": 2,
+     "amendments": 3,
+     "progressUpdates": 1,
+     "annualReports": 0,
+     "withdrawals": 0,
+     "terminations": 0,
+     "other": 0,
+     "targetAmountSum": 20000,
+     "maxAmountSum": 524000,
+     "raisedAmountSum": 2632344.29
     }
    ],
    "totals": {
-    "filings": 1109,
-    "newProjects": 390,
-    "amendments": 400,
-    "progressUpdates": 187,
+    "filings": 1115,
+    "newProjects": 392,
+    "amendments": 403,
+    "progressUpdates": 188,
     "annualReports": 89,
     "withdrawals": 28,
     "terminations": 15,
     "other": 0,
-    "targetAmountSum": 19565860.5,
-    "maxAmountSum": 648604671.6500003,
-    "raisedAmountSum": 109221878.63999999
+    "targetAmountSum": 19585860.5,
+    "maxAmountSum": 649128671.6500003,
+    "raisedAmountSum": 111854222.92999999
    }
   },
   "wefunder": {
@@ -5801,19 +5815,33 @@
      "targetAmountSum": 30000,
      "maxAmountSum": 5536456,
      "raisedAmountSum": 0
+    },
+    {
+     "date": "2026-12-14",
+     "filings": 3,
+     "newProjects": 2,
+     "amendments": 1,
+     "progressUpdates": 0,
+     "annualReports": 0,
+     "withdrawals": 0,
+     "terminations": 0,
+     "other": 0,
+     "targetAmountSum": 20000,
+     "maxAmountSum": 524000,
+     "raisedAmountSum": 0
     }
    ],
    "totals": {
-    "filings": 437,
-    "newProjects": 232,
-    "amendments": 135,
+    "filings": 440,
+    "newProjects": 234,
+    "amendments": 136,
     "progressUpdates": 24,
     "annualReports": 40,
     "withdrawals": 2,
     "terminations": 4,
     "other": 0,
-    "targetAmountSum": 12661999,
-    "maxAmountSum": 244659829,
+    "targetAmountSum": 12681999,
+    "maxAmountSum": 245183829,
     "raisedAmountSum": 13726820.6
    }
   },
@@ -7596,12 +7624,26 @@
      "targetAmountSum": 19180,
      "maxAmountSum": 617998.78,
      "raisedAmountSum": 0
+    },
+    {
+     "date": "2026-12-14",
+     "filings": 1,
+     "newProjects": 0,
+     "amendments": 1,
+     "progressUpdates": 0,
+     "annualReports": 0,
+     "withdrawals": 0,
+     "terminations": 0,
+     "other": 0,
+     "targetAmountSum": 0,
+     "maxAmountSum": 0,
+     "raisedAmountSum": 0
     }
    ],
    "totals": {
-    "filings": 227,
+    "filings": 228,
     "newProjects": 56,
-    "amendments": 100,
+    "amendments": 101,
     "progressUpdates": 42,
     "annualReports": 13,
     "withdrawals": 11,
@@ -9979,20 +10021,34 @@
      "targetAmountSum": 0,
      "maxAmountSum": 0,
      "raisedAmountSum": 0
+    },
+    {
+     "date": "2026-12-14",
+     "filings": 2,
+     "newProjects": 0,
+     "amendments": 1,
+     "progressUpdates": 1,
+     "annualReports": 0,
+     "withdrawals": 0,
+     "terminations": 0,
+     "other": 0,
+     "targetAmountSum": 0,
+     "maxAmountSum": 0,
+     "raisedAmountSum": 2632344.29
     }
    ],
    "totals": {
-    "filings": 352,
+    "filings": 354,
     "newProjects": 62,
-    "amendments": 151,
-    "progressUpdates": 102,
+    "amendments": 152,
+    "progressUpdates": 103,
     "annualReports": 26,
     "withdrawals": 7,
     "terminations": 4,
     "other": 0,
     "targetAmountSum": 1815197.2699999996,
     "maxAmountSum": 210553521.09999996,
-    "raisedAmountSum": 51549923.46
+    "raisedAmountSum": 54182267.75
    }
   },
   "republic": {
