@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T13:22:29.216Z",
+ "updatedAt": "2026-12-21T16:53:30.428Z",
  "platforms": {
   "all": {
    "days": [
@@ -3306,20 +3306,34 @@
      "targetAmountSum": 70000,
      "maxAmountSum": 7025000,
      "raisedAmountSum": 584161.24
+    },
+    {
+     "date": "2026-12-21",
+     "filings": 6,
+     "newProjects": 3,
+     "amendments": 2,
+     "progressUpdates": 1,
+     "annualReports": 0,
+     "withdrawals": 0,
+     "terminations": 0,
+     "other": 0,
+     "targetAmountSum": 40000,
+     "maxAmountSum": 372000,
+     "raisedAmountSum": 304672
     }
    ],
    "totals": {
-    "filings": 1137,
-    "newProjects": 400,
-    "amendments": 411,
-    "progressUpdates": 192,
+    "filings": 1143,
+    "newProjects": 403,
+    "amendments": 413,
+    "progressUpdates": 193,
     "annualReports": 89,
     "withdrawals": 30,
     "terminations": 15,
     "other": 0,
-    "targetAmountSum": 19775849.4,
-    "maxAmountSum": 666636663.3500004,
-    "raisedAmountSum": 114094626.57999998
+    "targetAmountSum": 19815849.4,
+    "maxAmountSum": 667008663.3500004,
+    "raisedAmountSum": 114399298.57999998
    }
   },
   "wefunder": {
@@ -5941,20 +5955,34 @@
      "targetAmountSum": 60000,
      "maxAmountSum": 7000000,
      "raisedAmountSum": 0
+    },
+    {
+     "date": "2026-12-21",
+     "filings": 6,
+     "newProjects": 3,
+     "amendments": 2,
+     "progressUpdates": 1,
+     "annualReports": 0,
+     "withdrawals": 0,
+     "terminations": 0,
+     "other": 0,
+     "targetAmountSum": 40000,
+     "maxAmountSum": 372000,
+     "raisedAmountSum": 304672
     }
    ],
    "totals": {
-    "filings": 449,
-    "newProjects": 239,
-    "amendments": 140,
-    "progressUpdates": 24,
+    "filings": 455,
+    "newProjects": 242,
+    "amendments": 142,
+    "progressUpdates": 25,
     "annualReports": 40,
     "withdrawals": 2,
     "terminations": 4,
     "other": 0,
-    "targetAmountSum": 12821999,
-    "maxAmountSum": 253666829,
-    "raisedAmountSum": 13726820.6
+    "targetAmountSum": 12861999,
+    "maxAmountSum": 254038829,
+    "raisedAmountSum": 14031492.6
    }
   },
   "startengine": {
