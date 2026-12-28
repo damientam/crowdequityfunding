@@ -31318,5 +31318,32 @@
   "netIncomeMostRecent": -1216.73,
   "raisedAmount": null,
   "progressUpdate": null
+ },
+ {
+  "adsh": "0002117258-26-000006",
+  "cik": "2117258",
+  "platform": "wefunder",
+  "form": "C/A",
+  "fileDate": "2026-12-28",
+  "edgarUrl": "https://www.sec.gov/Archives/edgar/data/2117258/000211725826000006/0002117258-26-000006-index.htm",
+  "submissionType": "C/A",
+  "issuerName": "NanoNest Corporation",
+  "issuerWebsite": "https://nanonest.com/",
+  "issuerCity": "Carlsbad",
+  "issuerState": "CA",
+  "jurisdiction": "DE",
+  "portalName": "Wefunder Portal LLC",
+  "securityType": "Preferred Stock",
+  "securityTypeOther": null,
+  "price": 1,
+  "offeringAmount": 50000,
+  "maximumOfferingAmount": 581379,
+  "deadlineDate": "2027-04-30",
+  "oversubscriptionAccepted": "Y",
+  "currentEmployees": 7,
+  "revenueMostRecent": 11079055,
+  "netIncomeMostRecent": 1008430,
+  "raisedAmount": null,
+  "progressUpdate": null
  }
 ]

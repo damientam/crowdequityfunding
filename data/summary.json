@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:37:10.235Z",
+ "updatedAt": "2026-12-28T17:52:52.260Z",
  "platforms": {
   "all": {
    "days": [
@@ -3348,12 +3348,26 @@
      "targetAmountSum": 29999.32,
      "maxAmountSum": 3123998.28,
      "raisedAmountSum": 50000
+    },
+    {
+     "date": "2026-12-28",
+     "filings": 1,
+     "newProjects": 0,
+     "amendments": 1,
+     "progressUpdates": 0,
+     "annualReports": 0,
+     "withdrawals": 0,
+     "terminations": 0,
+     "other": 0,
+     "targetAmountSum": 0,
+     "maxAmountSum": 0,
+     "raisedAmountSum": 0
     }
    ],
    "totals": {
-    "filings": 1160,
+    "filings": 1161,
     "newProjects": 410,
-    "amendments": 419,
+    "amendments": 420,
     "progressUpdates": 196,
     "annualReports": 89,
     "withdrawals": 31,
@@ -6025,12 +6039,26 @@
      "targetAmountSum": 10000,
      "maxAmountSum": 124000,
      "raisedAmountSum": 50000
+    },
+    {
+     "date": "2026-12-28",
+     "filings": 1,
+     "newProjects": 0,
+     "amendments": 1,
+     "progressUpdates": 0,
+     "annualReports": 0,
+     "withdrawals": 0,
+     "terminations": 0,
+     "other": 0,
+     "targetAmountSum": 0,
+     "maxAmountSum": 0,
+     "raisedAmountSum": 0
     }
    ],
    "totals": {
-    "filings": 463,
+    "filings": 464,
     "newProjects": 248,
-    "amendments": 143,
+    "amendments": 144,
     "progressUpdates": 26,
     "annualReports": 40,
     "withdrawals": 2,
